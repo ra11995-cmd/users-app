@@ -1,0 +1,24 @@
+.user-card {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.user-card__image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.user-card__name {
+  margin: 0;
+}
+
+.user-card__age,
+.user-card__email {
+  margin: 2px 0;
+}
